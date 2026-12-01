@@ -12,6 +12,7 @@ Na początek przeczytaj [opis projektu](../README.md) i [listę prac przed publi
 | Zasady przetwarzania danych | [Polityka prywatności](privacy-policy.pl.md) |
 | Obsługa zgłoszeń i przechowywanie danych | [Procedury prywatności](privacy-operations-plan.pl.md) |
 | Formularz prywatności Google Play | [Data Safety](google-play-data-safety.pl.md) |
+| Oferta w Google Play | [Opisy, grafika wyróżniająca i zrzuty](../mobile/docs/google-play/README.md) |
 | Aktualizacja dokumentów na stronie | [Pliki do publikacji](public/README.pl.md) |
 | Sprawdzenie jakości AI | [Odbiór uproszczeń](model-acceptance.pl.md) |
 | Pomiar czasu i kosztów AI | [Narzędzie pomiarowe](../backend/tools/Sedno.ModelBenchmark/README.md) |
