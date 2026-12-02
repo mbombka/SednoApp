@@ -17,9 +17,9 @@ w tym portugalski z Portugalii i norweski Bokmål.
 Od 27.11.2026 cały ruch API obsługuje backend Go. Właściciel potwierdził
 upraszczanie na telefonie po przełączeniu. [Stan produkcji](backend/deploy/firebase/README.pl.md#stan-produkcji).
 
-Wydanie Android 1.0.0 (20) zawiera obsługę subskrypcji i pakietu 1 000 użyć.
-Zakup i przywrócenie subskrypcji przez Google Play wymagają prób na telefonie
-przed publiczną publikacją. [Lista prac przed publikacją](Tasks.md).
+Sedno działa i jest dostępne w Google Play. Właściciel potwierdził 2.12.2026
+publikację aplikacji oraz pozytywny wynik testów zakupu pakietu 1 000 użyć
+i miesięcznej subskrypcji. [Lista zadań projektu](Tasks.md).
 
 | Informacja | Wartość |
 | --- | --- |
@@ -36,7 +36,7 @@ przed publiczną publikacją. [Lista prac przed publikacją](Tasks.md).
   i prywatności. Wynik można zaznaczyć i skopiować przez menu systemowe.
 - Tekst: maksymalnie 4000 znaków; pustego tekstu nie można wysłać.
 - Wersja darmowa: 5 uproszczeń dziennie, również bez konta. Reset o północy UTC.
-- Przygotowana subskrypcja: 9,99 zł miesięcznie, 400 uproszczeń dziennie łącznie.
+- Subskrypcja kosztuje 9,99 zł miesięcznie w Polsce i obejmuje 400 uproszczeń dziennie łącznie.
   Produkt Google Play `subscription_full`, plan `monthly` są skonfigurowane.
   [Instrukcja prób zakupów](mobile/docs/google_play_subscription_sandbox.md).
 - Pakiet: jednorazowy zakup 1000 użyć za 4,99 zł w Polsce. Cenę dla danego rynku

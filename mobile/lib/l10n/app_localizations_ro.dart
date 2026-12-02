@@ -324,6 +324,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subscriptionActive => 'Abonamentul tău este activ.';
 
   @override
+  String get subscriptionValid => 'Activ';
+
+  @override
   String get subscriptionAllowance =>
       'Poți simplifica până la 400 de texte pe zi.';
 
@@ -957,7 +960,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String testerUntil(String date) {
-    return 'Acces de testare până la $date (ora locală).';
+    return 'Valabil până la: $date';
   }
 
   @override
@@ -1003,7 +1006,7 @@ class AppLocalizationsRo extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Utilizări rămase în pachet: $countString';
+    return 'Utilizări rămase: $countString';
   }
 
   @override

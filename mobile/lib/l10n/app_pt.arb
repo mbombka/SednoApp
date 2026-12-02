@@ -93,6 +93,7 @@
   "emptyText": "O texto não pode estar vazio.",
   "textTooLong": "O texto pode ter até 4000 caracteres.",
   "subscriptionActive": "A tua subscrição está ativa.",
+  "subscriptionValid": "Ativa",
   "subscriptionAllowance": "Podes simplificar até 400 textos por dia.",
   "manageSubscriptionNotice": "Para alterar o pagamento ou cancelar a subscrição, abre o Google Play.",
   "manageSubscription": "Gerir subscrição no Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Acesso de teste até {date} (hora local).",
+  "testerUntil": "Válido até: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Compra única de 1000 utilizações para Simplificar e Corrigir. Usas primeiro o pacote e, quando se esgotar, voltas ao teu limite diário. O pacote não expira nem se renova automaticamente.",
   "buyPack": "Comprar pacote",
   "packSignIn": "Inicia sessão na tua conta Sedno para comprar ou restaurar o pacote.",
-  "packBalance": "Utilizações restantes no pacote: {count}",
+  "packBalance": "Utilizações restantes: {count}",
   "packCredited": "O pacote foi adicionado à tua conta.",
   "packReserved": "As utilizações restantes estão reservadas. Tenta novamente dentro de instantes.",
   "paidOptionsInAccount": "Encontras o pacote e a subscrição em Conta. O Google Play mostra os preços.",

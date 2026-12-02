@@ -93,6 +93,7 @@
   "emptyText": "Tekst nie może być pusty.",
   "textTooLong": "Tekst może mieć maksymalnie 4000 znaków.",
   "subscriptionActive": "Subskrypcja jest aktywna.",
+  "subscriptionValid": "Ważna",
   "subscriptionAllowance": "Możesz uprościć do 400 tekstów dziennie.",
   "manageSubscriptionNotice": "Aby zmienić płatność lub anulować subskrypcję, przejdź do Google Play.",
   "manageSubscription": "Zarządzaj subskrypcją w Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Dostęp testerski do {date} (czas lokalny).",
+  "testerUntil": "Ważny do: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Jednorazowy zakup 1000 użyć w trybach Uprość i Popraw. Najpierw korzystasz z pakietu, a po jego wyczerpaniu wracasz do limitu dziennego. Pakiet nie wygasa ani nie odnawia się automatycznie.",
   "buyPack": "Kup pakiet",
   "packSignIn": "Zaloguj się na konto Sedno, aby kupić lub przywrócić pakiet.",
-  "packBalance": "Użycia pozostałe w pakiecie: {count}",
+  "packBalance": "Pozostało: {count}",
   "packCredited": "Pakiet został dodany do Twojego konta.",
   "packReserved": "Pozostałe użycia z pakietu są już zarezerwowane. Spróbuj za chwilę.",
   "paidOptionsInAccount": "Pakiet i subskrypcję znajdziesz w menu Konto. Ceny pokazuje Google Play.",

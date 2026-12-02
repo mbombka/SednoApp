@@ -602,11 +602,13 @@ class _AccountScreenState extends State<AccountScreen>
                 ),
             ],
             if (_busy) const Center(child: CircularProgressIndicator()),
+            if (signedIn || widget.subscriptionModel != null)
+              const SizedBox(height: 24),
             if (signedIn && widget.quota != null)
               TesterAccessPanel(quota: widget.quota!),
-            if (widget.subscriptionModel case final model?)
+            if (signedIn || widget.subscriptionModel != null)
               SubscriptionPanel(
-                model: model,
+                model: widget.subscriptionModel,
                 signedIn: signedIn,
                 quota: widget.quota,
               ),

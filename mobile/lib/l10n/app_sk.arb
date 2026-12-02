@@ -93,6 +93,7 @@
   "emptyText": "Text nesmie byť prázdny.",
   "textTooLong": "Text môže mať najviac 4000 znakov.",
   "subscriptionActive": "Predplatné je aktívne.",
+  "subscriptionValid": "Aktívne",
   "subscriptionAllowance": "Môžete zjednodušiť až 400 textov denne.",
   "manageSubscriptionNotice": "Zmenu platby alebo zrušenie predplatného vykonáte v Google Play.",
   "manageSubscription": "Spravovať predplatné v Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Testovací prístup do {date} (miestny čas).",
+  "testerUntil": "Platný do: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Jednorazový nákup 1 000 použití pre režimy Zjednodušiť a Opraviť. Najprv použiješ balík, po jeho vyčerpaní sa vrátiš k dennému limitu. Balík nemá dátum platnosti a neobnovuje sa automaticky.",
   "buyPack": "Kúpiť balík",
   "packSignIn": "Prihlás sa do účtu Sedno a kúp alebo obnov balík.",
-  "packBalance": "Zostávajúce použitia v balíku: {count}",
+  "packBalance": "Zostávajúce použitia: {count}",
   "packCredited": "Balík bol pridaný do tvojho účtu.",
   "packReserved": "Zostávajúce použitia sú rezervované. Skús to znova o chvíľu.",
   "paidOptionsInAccount": "Balík a predplatné nájdeš v časti Účet. Ceny zobrazuje Google Play.",

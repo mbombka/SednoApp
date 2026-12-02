@@ -677,6 +677,12 @@ abstract class AppLocalizations {
   /// **'Subskrypcja jest aktywna.'**
   String get subscriptionActive;
 
+  /// No description provided for @subscriptionValid.
+  ///
+  /// In pl, this message translates to:
+  /// **'Ważna'**
+  String get subscriptionValid;
+
   /// No description provided for @subscriptionAllowance.
   ///
   /// In pl, this message translates to:
@@ -1772,7 +1778,7 @@ abstract class AppLocalizations {
   /// No description provided for @testerUntil.
   ///
   /// In pl, this message translates to:
-  /// **'Dostęp testerski do {date} (czas lokalny).'**
+  /// **'Ważny do: {date}'**
   String testerUntil(String date);
 
   /// No description provided for @cropPosition.
@@ -1832,7 +1838,7 @@ abstract class AppLocalizations {
   /// No description provided for @packBalance.
   ///
   /// In pl, this message translates to:
-  /// **'Użycia pozostałe w pakiecie: {count}'**
+  /// **'Pozostało: {count}'**
   String packBalance(int count);
 
   /// No description provided for @packCredited.

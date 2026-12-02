@@ -317,6 +317,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get subscriptionActive => 'Your subscription is active.';
 
   @override
+  String get subscriptionValid => 'Active';
+
+  @override
   String get subscriptionAllowance => 'You can simplify up to 400 texts a day.';
 
   @override
@@ -948,7 +951,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String testerUntil(String date) {
-    return 'Tester access until $date (local time).';
+    return 'Valid until: $date';
   }
 
   @override
@@ -994,7 +997,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Uses left in the pack: $countString';
+    return 'Uses left: $countString';
   }
 
   @override
@@ -1319,6 +1322,9 @@ class AppLocalizationsEnUs extends AppLocalizationsEn {
 
   @override
   String get subscriptionActive => 'Your subscription is active.';
+
+  @override
+  String get subscriptionValid => 'Active';
 
   @override
   String get subscriptionAllowance => 'You can simplify up to 400 texts a day.';
@@ -1952,7 +1958,7 @@ class AppLocalizationsEnUs extends AppLocalizationsEn {
 
   @override
   String testerUntil(String date) {
-    return 'Tester access until $date (local time).';
+    return 'Valid until: $date';
   }
 
   @override
@@ -1998,7 +2004,7 @@ class AppLocalizationsEnUs extends AppLocalizationsEn {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Uses left in the pack: $countString';
+    return 'Uses left: $countString';
   }
 
   @override

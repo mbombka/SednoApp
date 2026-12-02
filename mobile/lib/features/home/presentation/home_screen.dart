@@ -518,17 +518,13 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         _speechViewModel,
         _playbackViewModel,
         ?_photoViewModel,
-        ?_quotaSource?.quotaListenable,
       ]),
       builder: (context, _) {
         final busy =
             _inputViewModel.isLoading ||
             _speechViewModel.busy ||
             (_photoViewModel?.isLoading ?? false);
-        final quota = _quotaSource?.quotaListenable.value;
         final messages = <Widget>[
-          if (quota != null && quota.packBalance > 0)
-            _EditorNotice(context.l10n.packBalance(quota.packBalance)),
           if (_cameraUnavailable)
             _EditorNotice(
               context.l10n.cameraUnavailable,

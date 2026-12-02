@@ -29,6 +29,10 @@ void main() {
         ),
       );
       expect(find.text('Dostęp testerski'), findsOneWidget);
+      expect(find.textContaining('Ważny do:'), findsOneWidget);
+      expect(find.textContaining('400 tekstów'), findsNothing);
+      await tester.tap(find.text('Dostęp testerski'));
+      await tester.pumpAndSettle();
       expect(
         find.text('Dostęp jest bezpłatny i wygaśnie automatycznie.'),
         findsOneWidget,
@@ -76,7 +80,7 @@ void main() {
       ),
     );
     expect(tester.takeException(), isNull);
-    expect(find.bySemanticsLabel('Dostęp testerski'), findsOneWidget);
+    expect(find.bySemanticsLabel(RegExp('Dostęp testerski')), findsOneWidget);
     semantics.dispose();
   });
 }

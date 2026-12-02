@@ -111,7 +111,8 @@ przyznawaj dostęp testerom korzystającym z tej wersji. Starsza aplikacja nie z
 nowej wartości `tier`. Samo dodanie daty przed wdrożeniem backendu nie zmieni limitu.
 Istniejące konta bez pola zachowują dotychczasowe działanie; nie ma migracji bazy.
 Nie trzeba zmieniać produktu `subscription_full` ani planu `monthly`.
-Nadal należy wykonać osobne testy zakupów Google Play przed publicznym wydaniem.
+Testy zakupu pakietu i subskrypcji w Google Play zakończyły się powodzeniem.
+[Wynik i procedura testów zakupów](../mobile/docs/google_play_subscription_sandbox.md).
 
 ## Weryfikacja lokalna
 

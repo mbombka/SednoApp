@@ -93,6 +93,7 @@
   "emptyText": "Der Text darf nicht leer sein.",
   "textTooLong": "Der Text darf höchstens 4000 Zeichen haben.",
   "subscriptionActive": "Dein Abo ist aktiv.",
+  "subscriptionValid": "Aktiv",
   "subscriptionAllowance": "Du kannst bis zu 400 Texte pro Tag vereinfachen.",
   "manageSubscriptionNotice": "Öffne Google Play, um die Zahlung zu ändern oder das Abo zu kündigen.",
   "manageSubscription": "Abo in Google Play verwalten",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Testzugang bis {date} (Ortszeit).",
+  "testerUntil": "Gültig bis: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Einmaliger Kauf von 1.000 Nutzungen für Vereinfachen und Korrigieren. Du nutzt zuerst das Paket und danach wieder dein Tageskontingent. Das Paket läuft nicht ab und verlängert sich nicht automatisch.",
   "buyPack": "Paket kaufen",
   "packSignIn": "Melde dich bei Sedno an, um das Paket zu kaufen oder wiederherzustellen.",
-  "packBalance": "Verbleibende Nutzungen im Paket: {count}",
+  "packBalance": "Verbleibende Nutzungen: {count}",
   "packCredited": "Das Paket wurde deinem Konto hinzugefügt.",
   "packReserved": "Die verbleibenden Nutzungen sind reserviert. Versuche es gleich noch einmal.",
   "paidOptionsInAccount": "Paket und Abo findest du unter Konto. Google Play zeigt die Preise an.",

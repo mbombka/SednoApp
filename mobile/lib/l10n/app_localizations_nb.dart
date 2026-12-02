@@ -312,6 +312,9 @@ class AppLocalizationsNb extends AppLocalizations {
   String get subscriptionActive => 'Abonnementet ditt er aktivt.';
 
   @override
+  String get subscriptionValid => 'Aktivt';
+
+  @override
   String get subscriptionAllowance =>
       'Du kan forenkle opptil 400 tekster per dag.';
 
@@ -928,7 +931,7 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String testerUntil(String date) {
-    return 'Testtilgang til $date (lokal tid).';
+    return 'Gyldig til: $date';
   }
 
   @override
@@ -974,7 +977,7 @@ class AppLocalizationsNb extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Gjenstående bruk i pakken: $countString';
+    return 'Gjenstående bruk: $countString';
   }
 
   @override

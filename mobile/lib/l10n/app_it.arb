@@ -93,6 +93,7 @@
   "emptyText": "Il testo non può essere vuoto.",
   "textTooLong": "Il testo può contenere al massimo 4000 caratteri.",
   "subscriptionActive": "L’abbonamento è attivo.",
+  "subscriptionValid": "Attivo",
   "subscriptionAllowance": "Puoi semplificare fino a 400 testi al giorno.",
   "manageSubscriptionNotice": "Per modificare il pagamento o annullare l’abbonamento, apri Google Play.",
   "manageSubscription": "Gestisci abbonamento su Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Accesso tester fino al {date} (ora locale).",
+  "testerUntil": "Valido fino al: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Acquisto una tantum di 1.000 utilizzi per Semplifica e Correggi. Usi prima il pacchetto e, quando finisce, torni al limite giornaliero. Il pacchetto non scade e non si rinnova automaticamente.",
   "buyPack": "Acquista il pacchetto",
   "packSignIn": "Accedi al tuo account Sedno per acquistare o ripristinare il pacchetto.",
-  "packBalance": "Utilizzi rimasti nel pacchetto: {count}",
+  "packBalance": "Utilizzi rimasti: {count}",
   "packCredited": "Il pacchetto è stato aggiunto al tuo account.",
   "packReserved": "Gli utilizzi rimanenti sono riservati. Riprova tra poco.",
   "paidOptionsInAccount": "Trovi il pacchetto e l’abbonamento in Account. Google Play mostra i prezzi.",

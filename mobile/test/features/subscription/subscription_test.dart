@@ -111,6 +111,12 @@ void main() {
     await Future<void>.delayed(Duration.zero);
   }
 
+  Future<void> tapVisible(WidgetTester tester, Finder target) async {
+    await tester.ensureVisible(target);
+    await tester.tap(target);
+    await tester.pumpAndSettle();
+  }
+
   test(
     'manage opens Google Play and explains the manual path on failure',
     () async {
@@ -142,7 +148,12 @@ void main() {
     final signIn = tester.getTopLeft(find.text('Zaloguj przez Google')).dy;
     final subscription = tester.getTopLeft(find.text('Subskrypcja')).dy;
     expect(subscription, greaterThan(signIn));
+    expect(
+      tester.getTopLeft(find.text('Pakiet 1000 użyć')).dy,
+      lessThan(subscription),
+    );
     expect(find.text('Kup subskrypcję', skipOffstage: false), findsOneWidget);
+    expect(find.widgetWithText(FilledButton, 'Kup subskrypcję'), findsNothing);
   });
 
   for (final textScale in [1.0, 2.0]) {
@@ -173,12 +184,7 @@ void main() {
           ),
         );
         await tester.pumpAndSettle();
-        await tester.fling(
-          find.byType(SingleChildScrollView),
-          const Offset(0, -3000),
-          3000,
-        );
-        await tester.pumpAndSettle();
+        await tapVisible(tester, find.text('Subskrypcja'));
         for (final notice in [
           'Subskrypcja odnawia się automatycznie co miesiąc.',
           'Możesz ją anulować w każdej chwili w Google Play.',
@@ -208,6 +214,8 @@ void main() {
         ),
       ),
     );
+    expect(find.textContaining('Nowy limit codziennie o '), findsNothing);
+    await tapVisible(tester, find.text('Subskrypcja'));
     expect(find.textContaining('Nowy limit codziennie o '), findsOneWidget);
     quota.value = QuotaState(
       tier: QuotaTier.free,
@@ -240,6 +248,7 @@ void main() {
           ),
         ),
       );
+      if (!signedIn) await tapVisible(tester, find.text('Subskrypcja'));
       expect(find.text(hint), signedIn ? findsNothing : findsOneWidget);
     }
   });
@@ -258,12 +267,9 @@ void main() {
       );
     }
 
-    const purchaseActions = [
-      'Kup subskrypcję',
-      'Przywróć zakupy',
-      'Odśwież subskrypcję',
-    ];
+    const purchaseActions = ['Przywróć zakupy', 'Odśwież subskrypcję'];
     await show();
+    await tapVisible(tester, find.text('Subskrypcja'));
     for (final label in purchaseActions) {
       expect(find.text(label), findsOneWidget);
     }
@@ -271,10 +277,12 @@ void main() {
 
     backend.active = true;
     await show();
+    expect(find.text('Ważna'), findsOneWidget);
+    expect(find.text('Kup subskrypcję'), findsNothing);
     for (final label in purchaseActions) {
       expect(find.text(label), findsNothing);
     }
-    await tester.tap(find.text('Zarządzaj subskrypcją w Google Play'));
+    await tapVisible(tester, find.text('Zarządzaj subskrypcją w Google Play'));
     expect(store.manages, 1);
   });
 
@@ -401,13 +409,25 @@ void main() {
       ),
     );
     expect(find.text('Pakiet 1000 użyć'), findsOneWidget);
+    expect(find.text('Pozostało: 991'), findsOneWidget);
+    expect(find.text('€1.23'), findsNothing);
+    await tapVisible(tester, find.text('Pakiet 1000 użyć'));
     expect(find.text('€1.23'), findsOneWidget);
-    expect(find.text('Użycia pozostałe w pakiecie: 991'), findsOneWidget);
-    final buy = find.text('Kup pakiet');
-    await tester.ensureVisible(buy);
-    await tester.tap(buy);
-    await tester.pumpAndSettle();
+    await tapVisible(tester, find.widgetWithText(FilledButton, 'Kup pakiet'));
     expect(store.packBinding, 'server-binding');
+
+    await tapVisible(tester, find.text('Pakiet 1000 użyć'));
+    quota.value = QuotaState(
+      tier: QuotaTier.free,
+      limit: 5,
+      used: 5,
+      remaining: 0,
+      serverTime: DateTime.utc(2026, 10, 20, 12),
+      resetAt: DateTime.utc(2026, 10, 21),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Kup pakiet'), findsOneWidget);
+    expect(find.textContaining('Pozostało:'), findsNothing);
   });
 
   testWidgets('shows localized store price and purchase/restore controls', (
@@ -421,13 +441,15 @@ void main() {
         ),
       ),
     );
+    await tapVisible(tester, find.text('Subskrypcja'));
     expect(find.text('12,34 zł miesięcznie'), findsOneWidget);
     expect(find.textContaining('9,99'), findsNothing);
-    await tester.tap(find.text('Kup subskrypcję'));
-    await tester.pumpAndSettle();
+    await tapVisible(
+      tester,
+      find.widgetWithText(FilledButton, 'Kup subskrypcję'),
+    );
     expect(store.binding, 'server-binding');
-    await tester.tap(find.text('Przywróć zakupy'));
-    await tester.pumpAndSettle();
+    await tapVisible(tester, find.text('Przywróć zakupy'));
     expect(store.restored, true);
     await tester.pumpWidget(const SizedBox());
     model.dispose();
@@ -464,6 +486,7 @@ void main() {
         ),
       );
       expect(find.text('Kup subskrypcję'), findsNothing);
+      await tapVisible(tester, find.text('Subskrypcja'));
       expect(find.text('Przywróć zakupy'), findsOneWidget);
       expect(find.text('Zarządzaj subskrypcją w Google Play'), findsNothing);
       quota.value = QuotaState(
@@ -475,7 +498,10 @@ void main() {
         resetAt: DateTime.utc(2026, 10, 23),
       );
       await tester.pump();
-      expect(find.text('Kup subskrypcję'), findsOneWidget);
+      expect(
+        find.widgetWithText(FilledButton, 'Kup subskrypcję'),
+        findsOneWidget,
+      );
     },
   );
 }

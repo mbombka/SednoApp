@@ -1,6 +1,6 @@
 # Dokumentacja Sedno
 
-Na początek przeczytaj [opis projektu](../README.md) i [listę prac przed publikacją](../Tasks.md).
+Na początek przeczytaj [opis projektu](../README.md) i [listę zadań projektu](../Tasks.md).
 
 | Czego szukasz? | Dokument |
 | --- | --- |

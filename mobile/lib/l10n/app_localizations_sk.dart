@@ -315,6 +315,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get subscriptionActive => 'Predplatné je aktívne.';
 
   @override
+  String get subscriptionValid => 'Aktívne';
+
+  @override
   String get subscriptionAllowance => 'Môžete zjednodušiť až 400 textov denne.';
 
   @override
@@ -936,7 +939,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String testerUntil(String date) {
-    return 'Testovací prístup do $date (miestny čas).';
+    return 'Platný do: $date';
   }
 
   @override
@@ -981,7 +984,7 @@ class AppLocalizationsSk extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Zostávajúce použitia v balíku: $countString';
+    return 'Zostávajúce použitia: $countString';
   }
 
   @override

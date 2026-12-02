@@ -1,8 +1,8 @@
 # Aplikacja Android
 
-Aplikacja 1.0.0 (20) korzysta z publicznego API pod dotychczasowym adresem.
-Po wdrożeniu Go 27.11.2026 właściciel potwierdził upraszczanie na telefonie.
-Zakupy i przywrócenie subskrypcji wymagają prób przez Google Play.
+Sedno działa i jest dostępne w Google Play. Właściciel potwierdził 2.12.2026,
+że testy zakupu pakietu 1 000 użyć i miesięcznej subskrypcji zakończyły się
+powodzeniem.
 [Instrukcja prób zakupów](docs/google_play_subscription_sandbox.md).
 
 Potrzebujesz Fluttera z Dartem zgodnym z [pubspec.yaml](pubspec.yaml), Android SDK
@@ -111,7 +111,7 @@ plan z automatycznym odnawianiem, bez promocji.
 
 `simplifications_1000` to jednorazowy pakiet 1000 użyć (4,99 PLN w Polsce).
 W innych krajach aplikacja pokazuje cenę i walutę przekazane przez Google Play.
-Zakup wymaga konta Sedno. Saldo w Start i Konto obejmuje oba tryby i jest
+Zakup wymaga konta Sedno. Saldo widoczne w Koncie obejmuje oba tryby i jest
 zużywane przed limitem dziennym. Po wykorzystaniu pakiet można kupić ponownie.
 Do testu pakietu potrzebna jest wersja aplikacji i serwera zawierająca tę funkcję.
 

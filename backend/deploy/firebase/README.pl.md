@@ -214,5 +214,7 @@ skonfiguruj kopie z retencją do 30 dni i przećwicz odtworzenie oraz ponowne
 zastosowanie usunięć. Nie włączaj płatnych kopii ani PITR bez zmiany tej decyzji.
 
 Przed większym ruchem zmierz operacje Firestore i koszty Cloud Run oraz sprawdź
-limit IP za proxy. Przed publikacją pozostają [próby Google Play](../../../mobile/docs/google_play_internal_test.md).
+limit IP za proxy. Sedno jest dostępne w Google Play, a testy zakupu pakietu
+i subskrypcji zakończyły się powodzeniem.
+[Wynik i procedura testów zakupów](../../../mobile/docs/google_play_subscription_sandbox.md).
 Historyczne wdrożenie SQL: [raport z 19.10.2026](../../../docs/archiwum/task-14-deployment.pl.md).

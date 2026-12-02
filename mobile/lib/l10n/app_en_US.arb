@@ -93,6 +93,7 @@
   "emptyText": "Text cannot be empty.",
   "textTooLong": "Text can have up to 4000 characters.",
   "subscriptionActive": "Your subscription is active.",
+  "subscriptionValid": "Active",
   "subscriptionAllowance": "You can simplify up to 400 texts a day.",
   "manageSubscriptionNotice": "To change your payment or cancel your subscription, go to Google Play.",
   "manageSubscription": "Manage subscription in Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Tester access until {date} (local time).",
+  "testerUntil": "Valid until: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "A one-time purchase of 1,000 uses for Simplify and Correct. You use the pack first, then return to your daily allowance when it runs out. The pack does not expire or renew automatically.",
   "buyPack": "Buy pack",
   "packSignIn": "Sign in to your Sedno account to buy or restore the pack.",
-  "packBalance": "Uses left in the pack: {count}",
+  "packBalance": "Uses left: {count}",
   "packCredited": "The pack has been added to your account.",
   "packReserved": "The remaining uses are reserved. Try again shortly.",
   "paidOptionsInAccount": "Find the pack and subscription under Account. Google Play shows the prices.",

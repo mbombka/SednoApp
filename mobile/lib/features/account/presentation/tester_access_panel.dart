@@ -1,6 +1,7 @@
 import 'package:sedno_app/l10n/localization.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:sedno_app/app/access_tile.dart';
 import 'package:sedno_app/features/quota/domain/quota_state.dart';
 
 /// The server decides access; the device clock is used only to format the date.
@@ -20,23 +21,18 @@ class TesterAccessPanel extends StatelessWidget {
       final until =
           '${dates.formatCompactDate(date)}, ${dates.formatTimeOfDay(TimeOfDay.fromDateTime(date), alwaysUse24HourFormat: true)}';
       final active = expiresAt.isAfter(value.serverTime);
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          const SizedBox(height: 24),
-          Text(
-            context.l10n.testerAccess,
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
-          const SizedBox(height: 8),
+      return AccessTile(
+        title: context.l10n.testerAccess,
+        summary: active
+            ? context.l10n.testerUntil(until)
+            : context.l10n.testerExpired,
+        details: [
           if (active) ...[
-            Text(context.l10n.testerUntil(until)),
             Text(context.l10n.testerAllowance),
             Text(context.l10n.testerExpiryNotice),
             if (value.tier == QuotaTier.subscription)
               Text(context.l10n.testerHasSubscription),
           ] else ...[
-            Text(context.l10n.testerExpired),
             Text(
               value.tier == QuotaTier.subscription
                   ? context.l10n.subscriptionStillActive

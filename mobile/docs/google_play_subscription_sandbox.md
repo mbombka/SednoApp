@@ -1,9 +1,13 @@
 # Testy zakupów Google Play
 
+Właściciel potwierdził 2.12.2026, że testy zakupu pakietu 1 000 użyć
+(`simplifications_1000`) i miesięcznej subskrypcji (`subscription_full`, plan
+`monthly`) zakończyły się powodzeniem. Sedno działa i jest dostępne w Google Play.
+
 Obsługę płatności włączono 20.10.2026 na istniejącym serwerze `sedno-api`
 pod adresem `https://sednoapp-79241-api.web.app`, z dotychczasowym kontem
-usługi i bazą `(default)`. Próby wykonuj na kontach testerów licencji i telefonie
-z Google Play, przed udostępnieniem zakupów wszystkim użytkownikom.
+usługi i bazą `(default)`. Przy kolejnych wydaniach wykonuj próby na kontach
+testerów licencji i telefonie z Google Play.
 Testy automatyczne z atrapami nie zastępują zakupów w sklepie.
 
 [Stan wdrożenia i pozostałe ustawienia Play Console](../../docs/billing-deployment-2026-10-20.pl.md).

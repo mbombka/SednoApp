@@ -93,6 +93,7 @@
   "emptyText": "Texten får inte vara tom.",
   "textTooLong": "Texten får ha högst 4000 tecken.",
   "subscriptionActive": "Din prenumeration är aktiv.",
+  "subscriptionValid": "Aktiv",
   "subscriptionAllowance": "Du kan förenkla upp till 400 texter per dag.",
   "manageSubscriptionNotice": "Öppna Google Play för att ändra betalningen eller avsluta prenumerationen.",
   "manageSubscription": "Hantera prenumeration i Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Teståtkomst till {date} (lokal tid).",
+  "testerUntil": "Giltig till: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Ett engångsköp av 1 000 användningar för Förenkla och Rätta. Du använder paketet först och återgår till dagsgränsen när det tar slut. Paketet upphör inte att gälla och förnyas inte automatiskt.",
   "buyPack": "Köp paket",
   "packSignIn": "Logga in på ditt Sedno-konto för att köpa eller återställa paketet.",
-  "packBalance": "Återstående användningar i paketet: {count}",
+  "packBalance": "Återstående användningar: {count}",
   "packCredited": "Paketet har lagts till på ditt konto.",
   "packReserved": "De återstående användningarna är reserverade. Försök igen om en stund.",
   "paidOptionsInAccount": "Du hittar paketet och abonnemanget under Konto. Google Play visar priserna.",

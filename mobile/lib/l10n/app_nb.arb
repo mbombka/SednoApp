@@ -93,6 +93,7 @@
   "emptyText": "Teksten kan ikke være tom.",
   "textTooLong": "Teksten kan ha opptil 4000 tegn.",
   "subscriptionActive": "Abonnementet ditt er aktivt.",
+  "subscriptionValid": "Aktivt",
   "subscriptionAllowance": "Du kan forenkle opptil 400 tekster per dag.",
   "manageSubscriptionNotice": "Åpne Google Play for å endre betalingen eller avslutte abonnementet.",
   "manageSubscription": "Administrer abonnement i Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Testtilgang til {date} (lokal tid).",
+  "testerUntil": "Gyldig til: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "Et engangskjøp av 1 000 bruk i Forenkle og Rett. Du bruker pakken først og går tilbake til dagsgrensen når den er brukt opp. Pakken utløper ikke og fornyes ikke automatisk.",
   "buyPack": "Kjøp pakke",
   "packSignIn": "Logg inn på Sedno-kontoen din for å kjøpe eller gjenopprette pakken.",
-  "packBalance": "Gjenstående bruk i pakken: {count}",
+  "packBalance": "Gjenstående bruk: {count}",
   "packCredited": "Pakken er lagt til på kontoen din.",
   "packReserved": "De gjenstående brukene er reservert. Prøv igjen om litt.",
   "paidOptionsInAccount": "Du finner pakken og abonnementet under Konto. Google Play viser prisene.",

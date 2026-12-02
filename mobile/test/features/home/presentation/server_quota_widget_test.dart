@@ -95,7 +95,8 @@ void main() {
 
       repository.state.value = _quota(5, pack: 21);
       await tester.pump();
-      expect(find.text('Użycia pozostałe w pakiecie: 21'), findsOneWidget);
+      expect(find.textContaining('Pozostało: 21'), findsNothing);
+      expect(find.textContaining('Użycia pozostałe w pakiecie'), findsNothing);
       await tester.tap(find.text('Uprość'));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('quotaMessage')), findsNothing);

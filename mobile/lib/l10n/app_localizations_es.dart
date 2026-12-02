@@ -324,6 +324,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get subscriptionActive => 'Tu suscripción está activa.';
 
   @override
+  String get subscriptionValid => 'Activa';
+
+  @override
   String get subscriptionAllowance =>
       'Puedes simplificar hasta 400 textos al día.';
 
@@ -961,7 +964,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String testerUntil(String date) {
-    return 'Acceso de prueba hasta $date (hora local).';
+    return 'Válido hasta: $date';
   }
 
   @override
@@ -1007,7 +1010,7 @@ class AppLocalizationsEs extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Usos que quedan en el paquete: $countString';
+    return 'Usos restantes: $countString';
   }
 
   @override

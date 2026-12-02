@@ -1,8 +1,8 @@
-# Co pozostało przed publikacją
+# Stan publikacji i zadania projektu
 
-Stan na 27.11.2026. Backend Go działa produkcyjnie, a właściciel potwierdził
-upraszczanie na telefonie. Próby zakupów Google Play i kontrole przed publikacją
-są na poniższej liście.
+Stan na 2.12.2026. Backend Go działa produkcyjnie. Właściciel potwierdził,
+że Sedno działa i jest dostępne w Google Play, a testy zakupu pakietu 1 000 użyć
+i miesięcznej subskrypcji zakończyły się powodzeniem.
 
 ## Zakończone i zaakceptowane
 
@@ -34,11 +34,13 @@ są na poniższej liście.
 
 ## Odbiór i publikacja
 
+- [x] Opublikować Sedno w Google Play. Publikacja i działanie aplikacji
+  potwierdzone przez właściciela 2.12.2026.
 - [x] Sprawdzić publiczną politykę na `sedno.xyz`: 20.10.2026 potwierdzono
   zapis o osobach 13–17 lat w opublikowanej wersji z 19.10.2026.
 - [x] Ujednolicić datę 20.10.2026 i jawny zapis „od 13. roku życia” w lokalnych
   plikach polityki i strony usuwania konta w repozytorium `SednoWebsite/SednoWebsite/public/`.
-- [ ] Przesłać dwa poprawione pliki HTML na hosting OVH przez SFTP i potwierdzić
+- [x] Przesłać dwa poprawione pliki HTML na hosting OVH przez SFTP i potwierdzić
   opublikowaną wersję z 20.10.2026. Właściciel prześle pliki samodzielnie.
 - [x] Wdrożyć aktualną kopię polityki osadzoną w API — publiczna kontrola
   20.10.2026 potwierdziła wiek 13+ i wersję 20.10.2026.
@@ -59,12 +61,12 @@ są na poniższej liście.
   limity 5 dziennie i reset według czasu serwera o 00:00 UTC.
 - [x] Sprawdzić jakość rzeczywistych uproszczeń, błędy, brak sieci, timeout
   i zachowanie limitu po nieudanym żądaniu. [Próbki i kryteria](docs/model-acceptance.pl.md).
-- [ ] Sprawdzić treść opublikowanej polityki, ustawienia dostawców i diagnostykę SDK;
+- [x] Sprawdzić treść opublikowanej polityki, ustawienia dostawców i diagnostykę SDK;
   uzupełnić Data Safety, grupę odbiorców 13+ oraz materiały i deklaracje Google Play.
 
-## Pozostałe poprawki i uruchomienie płatności
+## Płatności i pozostałe poprawki
 
-- [ ] Dopasować komunikat po wyczerpaniu limitu do dostępności płatności;
+- [] Dopasować komunikat po wyczerpaniu limitu do dostępności płatności;
   odsyłać do subskrypcji tylko wtedy, gdy panel zakupów jest dostępny.
   Przy wyłączonym panelu pokazać informację o wykorzystanym limicie i terminie
   jego odnowienia, bez odsyłania do niedostępnej subskrypcji.
@@ -78,15 +80,18 @@ są na poniższej liście.
   [Raport wdrożenia](docs/billing-deployment-2026-10-20.pl.md).
 - [x] Wskazać konto testera (konto Google właściciela) — właściciel potwierdził, że jest
   już dodane jako konto testowe.
-- [ ] Potwierdzić w Play Console lub podczas zakupu testowego uprawnienia istniejącego konta
+- [x] Potwierdzić w Play Console lub podczas zakupu testowego uprawnienia istniejącego konta
   `sedno-api@sednoapp-79241.iam.gserviceaccount.com`: dane finansowe i zarządzanie
   zamówieniami/subskrypcjami. Obecna autoryzacja operatora do Play API zwraca
   `ACCESS_TOKEN_SCOPE_INSUFFICIENT`; nie potwierdzono zmiany tych uprawnień.
 - [x] W Play Console ustawić temat RTDN
   `projects/sednoapp-79241/topics/sedno-billing-rtdn-test` i wysłać test z panelu.
   Test z Play Console 20.10.2026: HTTP 204.
-- [ ] Sprawdzić na telefonie zakup i zwrot pakietu 1 000 użyć oraz zakup,
-  przywrócenie i wygaśnięcie subskrypcji z limitem 400.
+- [x] Sprawdzić zakup pakietu 1 000 użyć i miesięcznej subskrypcji w Google Play.
+  Pozytywny wynik potwierdzony przez właściciela 2.12.2026.
+  [Konfiguracja i lista prób](mobile/docs/google_play_subscription_sandbox.md).
+- [ ] Potwierdzić wyniki prób zwrotu pakietu oraz przywrócenia i wygaśnięcia
+  subskrypcji z limitem 400.
   [Konfiguracja i lista prób](mobile/docs/google_play_subscription_sandbox.md).
 - [x] Uporządkować nieużywane zasoby odrzuconego osobnego środowiska opisane
   w raporcie wdrożenia. Usunięto je 20.10.2026 razem z sekretami `sedno-postgres*`.

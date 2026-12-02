@@ -105,7 +105,9 @@ API może skalować się do zera; retencja nie zależy od ruchu. Nie używamy Fi
 
 Płatności skonfigurowano na istniejącym `sedno-api`, z kontem
 `sedno-api@sednoapp-79241.iam.gserviceaccount.com` i bazą `(default)`.
-Przed publicznym udostępnieniem wykonaj [testy zakupów na telefonie](../mobile/docs/google_play_subscription_sandbox.md).
+Właściciel potwierdził 2.12.2026 pomyślny zakup pakietu 1 000 użyć
+i miesięcznej subskrypcji w testach Google Play.
+[Wynik i procedura testów zakupów](../mobile/docs/google_play_subscription_sandbox.md).
 
 ### Subskrypcja
 

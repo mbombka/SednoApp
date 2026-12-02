@@ -93,6 +93,7 @@
   "emptyText": "Textul nu poate fi gol.",
   "textTooLong": "Textul poate avea cel mult 4000 de caractere.",
   "subscriptionActive": "Abonamentul tău este activ.",
+  "subscriptionValid": "Activ",
   "subscriptionAllowance": "Poți simplifica până la 400 de texte pe zi.",
   "manageSubscriptionNotice": "Pentru a schimba plata sau a anula abonamentul, deschide Google Play.",
   "manageSubscription": "Gestionează abonamentul în Google Play",
@@ -375,7 +376,7 @@
       }
     }
   },
-  "testerUntil": "Acces de testare până la {date} (ora locală).",
+  "testerUntil": "Valabil până la: {date}",
   "@testerUntil": {
     "placeholders": {
       "date": {
@@ -416,7 +417,7 @@
   "packDescription": "O singură plată pentru 1.000 de utilizări în modurile Simplifică și Corectează. Folosești mai întâi pachetul, iar când se termină revii la limita zilnică. Pachetul nu expiră și nu se reînnoiește automat.",
   "buyPack": "Cumpără pachetul",
   "packSignIn": "Conectează-te la contul Sedno pentru a cumpăra sau restabili pachetul.",
-  "packBalance": "Utilizări rămase în pachet: {count}",
+  "packBalance": "Utilizări rămase: {count}",
   "packCredited": "Pachetul a fost adăugat în contul tău.",
   "packReserved": "Utilizările rămase sunt rezervate. Încearcă din nou peste puțin timp.",
   "paidOptionsInAccount": "Găsești pachetul și abonamentul în Cont. Google Play afișează prețurile.",
